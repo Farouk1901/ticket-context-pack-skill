@@ -29,5 +29,8 @@ It is written for the **Context Pack for Jira** MCP server (a Forge app with a R
 
 Then connect the Context Pack for Jira MCP server, and ask: *"Work on PROJ-123 with the Context Pack tools."*
 
+## Demo data
+`demo/seed-demo.js` creates a realistic **Checkout Web** project (`CHK`) in your Atlassian site, with an epic, stories with acceptance criteria, a Confluence spec and runbook, comments and resolved history issues. Sign in as a site admin, open your site, paste the script into the browser console and press Enter.
+
 ## License
 MIT. See [LICENSE](LICENSE).
